@@ -28,3 +28,4 @@ Repositório desenvolvido para a disciplina utilizando **Python**, **MySQL** e c
 ## Fluxo Git/GitHub Utilizado
 
 - Desenvolvimento organizado em branch dedicada (`feature/operacoes-bd`) e integrado à `main`.
+# Nota
